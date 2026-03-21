@@ -1,0 +1,31 @@
+Largest Element in Array
+------------------------
+Problem Explanation::
+Given an array of integers nums, the goal is to find and return the maximum value present in the array.
+-------
+Pattern::
+Linear Scan: Iterating through a collection once to find a specific value or property.
+------------
+Concepts Used::
+1.Array Traversal
+2.Conditional Comparison
+----------
+How to Identify This Pattern::
+Look for keywords like "find the maximum," "find the minimum," or "find the best" in an unsorted dataset.
+------------
+Intuition::
+The core idea is to maintain a "running maximum."
+By assuming the first element is the largest and comparing it with every subsequent element,
+we ensure that by the end of the array, the variable holds the true maximum.
+-----------
+Approach::
+1.Handle the base case (initial value).
+2.Loop through the array starting from the second element.
+3.In each iteration, compare the current element with the stored largest value.
+4.Update largest if the current element is greater.
+5.Return the result after the loop completes
+-----------
+⭐ Why This Works ::
+This algorithm is optimal because to be 100% sure an element is the largest in an unsorted list, you must look at every element at least once. 
+This approach does exactly that with the minimum possible work.
+
